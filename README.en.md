@@ -74,7 +74,7 @@ In short: `SKILL.md` is **not required** for runtime and has been removed from t
 
 ## Open Source
 
-- License: `MIT` (see `LICENSE`)
+- License: `MITNC-1.0` (see `LICENSE`)
 - Repository visibility: Public
 
 ---

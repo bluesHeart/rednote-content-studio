@@ -74,7 +74,7 @@ python app.py --port 8000
 
 ## 开源协议
 
-- License: `MIT`（见 `LICENSE`）
+- License: `MITNC-1.0`（见 `LICENSE`）
 - Repo: Public
 
 ---
